@@ -3,11 +3,11 @@
 
 Manage users, groups and games while using game information from boardgameatlas ( https://www.boardgameatlas.com/api/docs/search & https://api.boardgameatlas.com/api )
 
-# [1 - Requirements, running and testing](https://github.com/isel-leic-pi/web-app-project-5/wiki/1---Requirements,-running-and-tests)
+# [1 - Requirements, running and testing](https://github.com/ibil/pi-proj/wiki/1---Requirements,-running-and-tests)
 
-# [2 - Application Structure](https://github.com/isel-leic-pi/web-app-project-5/wiki/2---Application-Structure)
+# [2 - Application Structure](https://github.com/ibil/pi-proj/wiki/2---Application-Structure)
 
-# [3 - Data Storage Design](https://github.com/isel-leic-pi/web-app-project-5/wiki/3---Data-Storage-Design)
+# [3 - Data Storage Design](https://github.com/ibil/pi-proj/wiki/3---Data-Storage-Design)
 
 
 # Remarks
